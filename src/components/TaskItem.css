@@ -1,0 +1,73 @@
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.task-item:hover {
+  border-color: #667eea;
+  background: #f0f2ff;
+}
+
+.task-item-completed {
+  opacity: 0.6;
+}
+
+.task-item-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.task-item-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #667eea;
+}
+
+.task-item-text {
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+  flex: 1;
+  user-select: none;
+}
+
+.task-item-completed .task-item-text {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.task-item-delete {
+  width: 32px;
+  height: 32px;
+  font-size: 24px;
+  line-height: 1;
+  color: #ff4757;
+  background: transparent;
+  border: 2px solid #ff4757;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.task-item-delete:hover {
+  background: #ff4757;
+  color: white;
+  transform: scale(1.1);
+}
+
+.task-item-delete:active {
+  transform: scale(0.95);
+}
